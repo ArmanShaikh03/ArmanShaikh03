@@ -1,24 +1,44 @@
-```
-Hi, I'm Arman Shaikh. I turn data into decisions.
-```
+<div align="center">
+  <h1>👋 Hi, I'm Arman Salim Shaikh</h1>
+  <h3>Data Analyst • Machine Learning Enthusiast</h3>
+  
+  <p align="center">
+    <a href="https://www.linkedin.com/in/arman-shaikh-2b8012343" target="_blank">
+      <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:arman07shaikh2712@gmail.com">
+      <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+    <a href="https://github.com/ArmanShaikh03" target="_blank">
+      <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="https://public.tableau.com/app/profile/arman.shaikh" target="_blank">
+      <img src="https://img.shields.io/badge/TABLEAU-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+    </a>
+  </p>
 
-```
-Data Analyst skilled in SQL, Power BI, Excel and Python. Based in Mumbai, open
-to Data Analyst roles.
-```
+  <p align="center">
+    <img src="https://komarev.com/ghpvc/?username=ArmanShaikh03&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  </p>
+</div>
 
-- `**Featured projects**` 
+---
 
-- `Retail Sales Dashboard (Power BI, DAX): which regions and products drive profit` 
+### 🧑‍💻 About Me
 
-- `Customer Lifetime Value (SQL): top 10% of customers bring 45% of revenue` 
-
-- `Loan Default Prediction (Python, scikit-learn): 0.78 recall on imbalanced data` 
-
-- `**Tools:** SQL · Python · pandas · Power BI · Tableau · Excel · Git` 
-
-```
-Reach me: https://www.linkedin.com/in/arman-shaikh-2b8012343/ ·
-arman07shaikh2712@gmail.com
-```
-
+```java
+public class ArmanSalimShaikh {
+    String education   = "BCA @ Bunts Sangha College, YCMOU (2026)";
+    String currentRole = "Data Analyst";
+    
+    String[] focus = {
+        "Business Intelligence & Dashboards",
+        "Machine Learning & Deep Learning",
+        "Data Visualization & KPI Tracking"
+    };
+    
+    String mission = "Build scalable analytics solutions and translate complex datasets " +
+                     "into actionable business intelligence.";
+                     
+    boolean openToOpportunities = true;
+}
