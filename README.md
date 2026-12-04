@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <h3>Python &nbsp;|&nbsp; SQL &nbsp;|&nbsp; Power BI &nbsp;|&nbsp; Tableau</h3>
+  <h3>Data Analysis &nbsp;|&nbsp; Data Science &nbsp;|&nbsp; Power BI &nbsp;|&nbsp; Tableau &nbsp;|&nbsp; ML &nbsp;|&nbsp; Deep Learning &nbsp;|&nbsp; Python Libraries</h3>
   
   <p align="center">
     <a href="https://www.linkedin.com/in/arman-shaikh-2b8012343" target="_blank">
@@ -33,15 +33,16 @@
 public class ArmanSalimShaikh {
     String education   = "BCA @ Bunts Sangha College, YCMOU (2026)";
     String currentRole = "Data Analyst";
-    
+
     String[] focus = {
-        "Business Intelligence & Dashboards",
-        "Machine Learning & Deep Learning",
-        "Data Visualization & KPI Tracking"
+        "Data Analysis & Business Intelligence",
+        "Data Science & Machine Learning",
+        "Deep Learning & Python Libraries",
+        "Power BI, Tableau & Advanced Excel"
     };
-    
-    String mission = "Deliver data-driven strategies and AI solutions " +
-                     "that optimize efficiency and drive measurable business growth.";
-                     
+
+    String mission = "Build scalable analytics solutions and translate complex " +
+                     "datasets into actionable business intelligence.";
+
     boolean openToOpportunities = true;
 }
