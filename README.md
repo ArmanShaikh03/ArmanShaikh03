@@ -1,10 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C7A89&height=200&section=header&text=Arman%20Salim%20Shaikh&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%E2%80%A2%20Machine%20Learning%20Enthusiast&descAlignY=58&descAlign=50&descColor=ffffff" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C7A89&height=200&section=header&text=Arman%20Salim%20Shaikh&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analysis%20%7C%20Data%20Science%20%7C%20Power%20BI%20%7C%20Tableau%20%7C%20ML%20%7C%20Deep%20Learning%20%7C%20Python%20Libraries&descAlignY=58&descAlign=50&descColor=ffffff" width="100%"/>
 </div>
 
 <div align="center">
-  <h3>Data Analysis &nbsp;|&nbsp; Data Science &nbsp;|&nbsp; Power BI &nbsp;|&nbsp; Tableau &nbsp;|&nbsp; ML &nbsp;|&nbsp; Deep Learning &nbsp;|&nbsp; Python Libraries</h3>
-  
   <p align="center">
     <a href="https://www.linkedin.com/in/arman-shaikh-2b8012343" target="_blank">
       <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
